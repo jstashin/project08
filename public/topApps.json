@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://i.postimg.cc/FKBnbz6K/415827025-8c8ae3a9-e04c-4524-b7d1-d373a4bb5041.jpg",
+    "title": "WeatherPro: Forecast & Radar",
+    "companyName": "WeatherTech",
+    "appId": 1,
+    "description": "An app that provides real-time weather updates and forecasts.",
+    "size": 30,
+    "reviews": 100000,
+    "ratingAvg": 4.5,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 48000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/d1gpF3Rx/7961909-3792511.jpg",
+    "title": "FT-Fitness Tracker",
+    "companyName": "FitLife",
+    "appId": 2,
+    "description": "Track your fitness goals and activities with this easy-to-use app.",
+    "size": 50,
+    "reviews": 50000,
+    "ratingAvg": 4.0,
+    "downloads": 2000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 8000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 25000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/4NGZH2tF/39453410-gst-bg-070-05.jpg",
+    "title": "PT-Photo Editor",
+    "companyName": "CL-Creative Labs",
+    "appId": 3,
+    "description": "Edit your photos with powerful and easy-to-use editing tools.",
+    "size": 80,
+    "reviews": 200000,
+    "ratingAvg": 4.7,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 180000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/hGL1vjBP/demo-app-6.webp",
+    "title": "TD:To-Do Planner",
+    "companyName": "Planner studio",
+    "appId": 4,
+    "description": "A fun and interactive game with challenging levels.",
+    "size": 100,
+    "reviews": 300000,
+    "ratingAvg": 4.2,
+    "downloads": 15000000,
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 3000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 80000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/Y0Yg9rZX/demo-app-2.webp",
+    "title": "WeatherPro: Forecast & Radar",
+    "companyName": "WeatherTech",
+    "appId": 5,
+    "description": "An app that provides real-time weather updates and forecasts.",
+    "size": 40,
+    "reviews": 120000,
+    "ratingAvg": 4.3,
+    "downloads": 8000000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 8000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 50000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/hGL1vjBP/demo-app-6.webp",
+    "title": "Finance Tracker",
+    "companyName": "MoneyMaster",
+    "appId": 6,
+    "description": "Manage your personal finances, track your spending and savings.",
+    "size": 50,
+    "reviews": 95000,
+    "ratingAvg": 4.4,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 28000 }]
+    },
+ 
+  {
+    "image": "https://i.postimg.cc/8zVF5bPd/demo-app-3.webp",
+    "title": "Language Learning",
+    "companyName": "LinguaTech",
+    "appId": 7,
+    "description": "Learn new languages quickly with this engaging and interactive app.",
+    "size": 60,
+    "reviews": 150000,
+    "ratingAvg": 4.8,
+    "downloads": 20000000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 8000 },
+      { "name": "5 star", "count": 140000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/LXsgS64f/13455305-MEMPHIS-MINIMALIST-AESTHETIC-GENERAL-INSTAGRAM-STORY-Freepik.jpg",
+    "title": "Task Manager",
+    "companyName": "ProductivityPro",
+    "appId": 8,
+    "description": "Keep track of your tasks and to-do lists with this intuitive app.",
+    "size": 30,
+    "reviews": 60000,
+    "ratingAvg": 4.6,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 8000 },
+      { "name": "5 star", "count": 22000 }
+    ]
+  }
+    ]
