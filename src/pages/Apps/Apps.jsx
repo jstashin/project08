@@ -44,7 +44,7 @@ const Apps = () => {
       {searchLoading ? (
   <div className="flex justify-center items-center py-10">
    <span className="loading loading-bars loading-lg"></span>
-    <span className="ml-3 text-gray-600">Searching...</span>
+    
   </div>
 ) : (
   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-6">
