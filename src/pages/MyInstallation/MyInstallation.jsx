@@ -1,7 +1,7 @@
 import React from "react";
 import { toast, ToastContainer } from "react-toastify";
 import { useApp } from "../../assets/hooks/useApps";
- import { FaDownload, FaStar } from "react-icons/fa";
+import { FaDownload, FaStar } from "react-icons/fa";
 
 const MyInstallation = () => {
   const { installed, uninstallApp } = useApp();
@@ -12,7 +12,7 @@ const MyInstallation = () => {
   };
 
   return (
-    <div className="max-w-6xl mx-auto p-4">
+    <div className="max-w-6xl mx-auto p-4 mb-3">
       <ToastContainer />
       {installed.length === 0 ? (
         <p>No apps installed yet.</p>
