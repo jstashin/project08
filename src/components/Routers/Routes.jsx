@@ -1,37 +1,44 @@
-import React, { Component } from 'react';
-import Root from '../../pages/Root/Root';
-import { createBrowserRouter } from 'react-router';
-import Home from '../../pages/Root/Home/Home';
-import Apps from '../../pages/Apps/Apps';
-import Installation from '../../pages/Installation/Installation';
-import Details from '../../pages/appdetails/Details';
+import React from "react";
+import { createBrowserRouter } from "react-router";
+import Root from "../../pages/Root/Root";
+import Home from "../../pages/Root/Home/Home";
+import Apps from "../../pages/Apps/Apps";
+import Details from "../../pages/appdetails/Details";
+import Installation from "../../pages/Installation/Installation";
+import MyInstallation from "../../pages/MyInstallation/MyInstallation";
+import Error from "../../pages/Error";
+
 
 export const router = createBrowserRouter([
   {
     path: "/",
     Component:Root,
-    children:[
+    errorElement:<Error></Error>,
+    children: [
       {
-        index:true,
-        loader:()=>fetch('topApps.json'),
+        index: true,
+        loader: () => fetch("allApps.json"),
         path:"/",
         Component:Home,
       },
       {
-        path:"/apps",
+        path: "/main",
+        loader: () => fetch("./allApps.json"),
         Component:Apps,
       },
       {
-        path:"/installation",
+        path: "/details/:id",
+        loader: () => fetch("./allApps.json"),
+        Component:Details,
+      },
+      {
+        path: "/installation",
         Component:Installation,
       },
       {
-      loader:()=>fetch('topApps.json'),
-      path:"/details/:id",
-      Component:Details,
+        path: "/my-installation",
+      Component:MyInstallation,
       }
-
-      
     ]
-  },
+  }
 ]);

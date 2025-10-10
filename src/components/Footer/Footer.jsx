@@ -1,12 +1,12 @@
 import React from 'react';
-import logoimg from '../../../public/logo.png';
+import logoImg from '/logo.png';
 
 const Footer = () => {
     return (
         <div>
             <footer className="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
   <aside className='flex '>
-    <img className="w-10 ml-3 mr-1" src={logoimg} alt="Logo" />
+    <img className="w-10 ml-3 mr-1" src={logoImg} alt="Logo" />
             <span className="mt-2 text-xl text-white">HERO.IO</span>
   </aside>
   <nav>

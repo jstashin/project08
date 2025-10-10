@@ -1,7 +1,7 @@
 import React from 'react';
 import { FaGooglePlay } from "react-icons/fa";
 import { FaAppStoreIos } from "react-icons/fa";
-import banimg from "../../../public/hero.png";
+import bannerImg from "/hero.png";
 import States from '../States/States';
 
 const Banner = () => {
@@ -39,7 +39,7 @@ const Banner = () => {
       </div>
       <div className="flex justify-center mt-10">
         <img
-          src={banimg}
+          src={bannerImg}
           alt=""
           className="w-[320px] md:w-[400px] lg:w-[450px] "
         />
